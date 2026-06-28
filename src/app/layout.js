@@ -15,8 +15,30 @@ const ebGaramond = EB_Garamond({
 });
 
 export const metadata = {
+  metadataBase: new URL(process.env.NEXT_PUBLIC_APP_URL || "https://praverra.com"),
   title: "Praverra | Luxury Bathware & Sinks",
-  description: "Sculptural water delivery systems. Designed for perfect flow.",
+  description: "Praverra harmonizes bespoke luxury craftsmanship with advanced smart-bathing technology to redefine your daily water rituals. Experience an unprecedented, highly personalized bathing sanctuary designed for sensory flow, wellness, and modern elegance.",
+  icons: {
+    icon: "/logo domain.png",
+    shortcut: "/logo domain.png",
+    apple: "/logo domain.png",
+  },
+  openGraph: {
+    title: "Praverra | Luxury Bathware & Sinks",
+    description: "Praverra harmonizes bespoke luxury craftsmanship with advanced smart-bathing technology to redefine your daily water rituals. Experience an unprecedented, highly personalized bathing sanctuary designed for sensory flow, wellness, and modern elegance.",
+    images: [
+      {
+        url: "/logo domain.png",
+        alt: "Praverra Logo",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Praverra | Luxury Bathware & Sinks",
+    description: "Praverra harmonizes bespoke luxury craftsmanship with advanced smart-bathing technology to redefine your daily water rituals. Experience an unprecedented, highly personalized bathing sanctuary designed for sensory flow, wellness, and modern elegance.",
+    images: ["/logo domain.png"],
+  },
 };
 
 export default function RootLayout({ children }) {
