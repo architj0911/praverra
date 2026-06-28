@@ -309,15 +309,28 @@ export default function ProductDetailPage() {
             )}
 
             <div className="pt-4 flex flex-col gap-6">
-              <div className="flex items-baseline gap-4">
+              <div className="flex items-baseline gap-4 flex-wrap">
                 <span className="font-headline-md text-headline-md text-secondary">
                   ₹{(selectedSize ? selectedSize.price : product.price).toLocaleString("en-IN")}
                 </span>
-                {(selectedSize ? selectedSize.mrp : product.mrp) && (
-                  <span className="font-body-md text-body-md text-on-surface-variant line-through">
-                    ₹{(selectedSize ? selectedSize.mrp : product.mrp).toLocaleString("en-IN")}
-                  </span>
-                )}
+                {(() => {
+                  const priceVal = selectedSize ? selectedSize.price : product.price;
+                  const mrpVal = selectedSize ? selectedSize.mrp : product.mrp;
+                  if (mrpVal && mrpVal > priceVal) {
+                    const discount = Math.round(((mrpVal - priceVal) / mrpVal) * 100);
+                    return (
+                      <div className="flex items-center gap-3">
+                        <span className="font-body-md text-body-md text-on-surface-variant line-through">
+                          ₹{mrpVal.toLocaleString("en-IN")}
+                        </span>
+                        <span className="text-[13px] font-bold text-primary bg-primary/10 px-2.5 py-1 rounded border border-primary/20">
+                          {discount}% OFF
+                        </span>
+                      </div>
+                    );
+                  }
+                  return null;
+                })()}
               </div>
               <div className="flex flex-col sm:flex-row gap-4">
                 <button
@@ -493,9 +506,21 @@ export default function ProductDetailPage() {
                           {rec.tagline}
                         </p>
                       </div>
-                      <span className="font-headline-sm text-headline-sm text-secondary pt-2">
-                        ₹{rec.price.toLocaleString("en-IN")}
-                      </span>
+                      <div className="flex items-baseline gap-2 pt-2 flex-wrap">
+                        <span className="font-headline-sm text-headline-sm text-secondary">
+                          ₹{rec.price.toLocaleString("en-IN")}
+                        </span>
+                        {rec.mrp && rec.mrp > rec.price && (
+                          <div className="flex items-center gap-1.5">
+                            <span className="text-[11px] text-on-surface-variant/70 line-through">
+                              ₹{rec.mrp.toLocaleString("en-IN")}
+                            </span>
+                            <span className="text-[11px] font-bold text-primary">
+                              {Math.round(((rec.mrp - rec.price) / rec.mrp) * 100)}% OFF
+                            </span>
+                          </div>
+                        )}
+                      </div>
                     </div>
                   </Link>
                 ))}

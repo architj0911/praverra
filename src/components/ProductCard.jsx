@@ -17,13 +17,25 @@ export default function ProductCard({ product }) {
         </div>
 
         {/* Header Details */}
-        <div className="flex justify-between items-start mb-2">
+        <div className="flex justify-between items-start mb-2 gap-2">
           <h3 className="font-headline-md text-[20px] md:text-headline-md text-on-surface line-clamp-1">
             {product.name}
           </h3>
-          <span className="font-title-lg text-title-lg text-primary">
-            ₹{product.price.toLocaleString("en-IN")}
-          </span>
+          <div className="flex flex-col items-end shrink-0">
+            <span className="font-title-lg text-title-lg text-primary">
+              ₹{product.price.toLocaleString("en-IN")}
+            </span>
+            {product.mrp && product.mrp > product.price && (
+              <div className="flex items-center gap-1.5 mt-0.5">
+                <span className="text-[11px] text-on-surface-variant/70 line-through">
+                  ₹{product.mrp.toLocaleString("en-IN")}
+                </span>
+                <span className="text-[11px] font-bold text-primary">
+                  {Math.round(((product.mrp - product.price) / product.mrp) * 100)}% OFF
+                </span>
+              </div>
+            )}
+          </div>
         </div>
 
         {/* Short description */}
