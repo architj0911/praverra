@@ -68,7 +68,7 @@ export default function WarrantyPage() {
                   1-Year Standard Warranty
                 </span>
                 <p className="font-body-md text-[13px] text-on-surface-variant leading-relaxed">
-                  Covers manufacturing defects, finish peeling, structural failures, and component malfunctions under normal care.
+                  Covers manufacturing defects, structural failures, and component malfunctions under normal care.
                 </p>
               </div>
             </div>
@@ -89,6 +89,9 @@ export default function WarrantyPage() {
               </li>
               <li>
                 <strong className="text-white">Improper Installation:</strong> Damage incurred during installation or modification by uncertified plumbing personnel.
+              </li>
+              <li>
+                <strong className="text-white">Wear & Tear:</strong> Peeling, scratching, fading, or discoloration arising from normal daily usage, abrasion, or aging of the surface finish.
               </li>
             </ul>
           </div>
