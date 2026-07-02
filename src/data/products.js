@@ -374,7 +374,7 @@ export const products = [
     tagline: "Uncompromising linear drainage designed to blend seamlessly with matte tile formats.",
     description: "The ultimate tile-in drainer solution with a premium matte finish. Integrates into your shower flooring, creating a continuous flow of design while delivering exceptional drainage capacity.",
     finishes: [],
-    finishGuarantee: "3-Year Rusting Warranty",
+    finishGuarantee: "Premium Finish",
     style: "Minimalist",
     specs: {
       "Drain Type": "Tile-Insert Linear Shower Drain",
@@ -384,7 +384,7 @@ export const products = [
     },
     bento: {
       sustainability: "Engineered with built-in hair catchers and direct-siphon traps to optimize flow rates without chemicals.",
-      finish: "Crafted from marine-grade steel to ensure absolute corrosion resistance, backed by a 3-year rusting warranty under all water conditions.",
+      finish: "Crafted from marine-grade steel to ensure absolute corrosion resistance and durability under all water conditions.",
       balance: "Perfect low-profile engineering enables flush installation in zero-entry walk-in shower wet rooms.",
       story: "Crafted to preserve the clean, continuous visual plane of luxury tile installations by making the drainage system almost invisible."
     }
@@ -420,7 +420,7 @@ export const products = [
     tagline: "Bold matte black linear drainage designed to elevate modern shower architecture.",
     description: "The ultimate tile-in drainer solution with a premium matte black finish. Integrates into your shower flooring, creating a continuous flow of design while delivering exceptional drainage capacity.",
     finishes: [],
-    finishGuarantee: "3-Year Rusting Warranty",
+    finishGuarantee: "Premium Finish",
     style: "Minimalist",
     specs: {
       "Drain Type": "Tile-Insert Linear Shower Drain",
@@ -430,7 +430,7 @@ export const products = [
     },
     bento: {
       sustainability: "Engineered with built-in hair catchers and direct-siphon traps to optimize flow rates without chemicals.",
-      finish: "Premium matte black coating engineered to resist corrosion and rusting under all water conditions, backed by a 3-year warranty.",
+      finish: "Premium matte black coating engineered to resist corrosion and rusting under all water conditions.",
       balance: "Perfect low-profile engineering enables flush installation in zero-entry walk-in shower wet rooms.",
       story: "Crafted to preserve the clean, continuous visual plane of luxury tile installations by making the drainage system almost invisible."
     }
@@ -464,7 +464,7 @@ export const products = [
     tagline: "Exquisite brushed gold linear drainage designed to bring warmth and sophistication to your shower space.",
     description: "The ultimate tile-in drainer solution with a premium brushed gold finish. Integrates into your shower flooring, creating a continuous flow of design while delivering exceptional drainage capacity.",
     finishes: [],
-    finishGuarantee: "3-Year Rusting Warranty",
+    finishGuarantee: "Premium Finish",
     style: "Minimalist",
     specs: {
       "Drain Type": "Tile-Insert Linear Shower Drain",
@@ -474,7 +474,7 @@ export const products = [
     },
     bento: {
       sustainability: "Engineered with built-in hair catchers and direct-siphon traps to optimize flow rates without chemicals.",
-      finish: "Lustrous gold finish engineered to resist corrosion and rusting under all water conditions, backed by a 3-year warranty.",
+      finish: "Lustrous gold finish engineered to resist corrosion and rusting under all water conditions.",
       balance: "Perfect low-profile engineering enables flush installation in zero-entry walk-in shower wet rooms.",
       story: "Crafted to preserve the clean, continuous visual plane of luxury tile installations by making the drainage system almost invisible."
     }
@@ -508,7 +508,7 @@ export const products = [
     tagline: "Exquisite brushed rose gold linear drainage designed to bring warmth and sophistication to your shower space.",
     description: "The ultimate tile-in drainer solution with a premium brushed rose gold finish. Integrates into your shower flooring, creating a continuous flow of design while delivering exceptional drainage capacity.",
     finishes: [],
-    finishGuarantee: "3-Year Rusting Warranty",
+    finishGuarantee: "Premium Finish",
     style: "Minimalist",
     specs: {
       "Drain Type": "Tile-Insert Linear Shower Drain",
@@ -518,7 +518,7 @@ export const products = [
     },
     bento: {
       sustainability: "Engineered with built-in hair catchers and direct-siphon traps to optimize flow rates without chemicals.",
-      finish: "Lustrous rose gold finish engineered to resist corrosion and rusting under all water conditions, backed by a 3-year warranty.",
+      finish: "Lustrous rose gold finish engineered to resist corrosion and rusting under all water conditions.",
       balance: "Perfect low-profile engineering enables flush installation in zero-entry walk-in shower wet rooms.",
       story: "Crafted to preserve the clean, continuous visual plane of luxury tile installations by making the drainage system almost invisible."
     }
@@ -526,7 +526,7 @@ export const products = [
   {
     id: "praverra-shower-drainer-matt",
     name: "Praverra Shower Drainer Matt",
-    price: 1499,
+    price: 999,
     mrp: 1999,
     category: "drainers",
     image: "/products/drainers/praverra shower drainer matt/PRAVERRA SHOWER DRAINER MATT COLOUR 2.png",
@@ -543,15 +543,15 @@ export const products = [
     ],
     craftsmanshipImage: "/products/drainers/praverra shower drainer matt/PRAVERRA SHOWER DRAINER MATT COLOUR 1.png",
     sizes: [
-      { size: "8*4", mrp: 1999, price: 1499 },
-      { size: "12*4", mrp: 2499, price: 1749 },
-      { size: "16*4", mrp: 2999, price: 2099 },
-      { size: "24*4", mrp: 3499, price: 2449 }
+      { size: "8*4", mrp: 1999, price: 999 },
+      { size: "12*4", mrp: 2499, price: 1249 },
+      { size: "16*4", mrp: 2999, price: 1499 },
+      { size: "24*4", mrp: 3499, price: 1749 }
     ],
     tagline: "Uncompromising linear drainage designed to blend seamlessly with matte tile formats.",
     description: "The ultimate tile-in drainer solution with a premium matte finish. Integrates into your shower flooring, creating a continuous flow of design while delivering exceptional drainage capacity.",
     finishes: [],
-    finishGuarantee: "3-Year Rusting Warranty",
+    finishGuarantee: "Premium Finish",
     style: "Minimalist",
     specs: {
       "Drain Type": "Tile-Insert Linear Shower Drain",
@@ -561,7 +561,7 @@ export const products = [
     },
     bento: {
       sustainability: "Engineered with built-in hair catchers and direct-siphon traps to optimize flow rates without chemicals.",
-      finish: "Crafted from marine-grade steel to ensure absolute corrosion resistance, backed by a 3-year rusting warranty under all water conditions.",
+      finish: "Crafted from marine-grade steel to ensure absolute corrosion resistance and durability under all water conditions.",
       balance: "Perfect low-profile engineering enables flush installation in zero-entry walk-in shower wet rooms.",
       story: "Crafted to preserve the clean, continuous visual plane of luxury tile installations by making the drainage system almost invisible."
     }
@@ -594,7 +594,7 @@ export const products = [
     tagline: "Bold matte black linear drainage designed to elevate modern shower architecture.",
     description: "The ultimate tile-in drainer solution with a premium matte black finish. Integrates into your shower flooring, creating a continuous flow of design while delivering exceptional drainage capacity.",
     finishes: [],
-    finishGuarantee: "3-Year Rusting Warranty",
+    finishGuarantee: "Premium Finish",
     style: "Minimalist",
     specs: {
       "Drain Type": "Tile-Insert Linear Shower Drain",
@@ -604,7 +604,7 @@ export const products = [
     },
     bento: {
       sustainability: "Engineered with built-in hair catchers and direct-siphon traps to optimize flow rates without chemicals.",
-      finish: "Premium matte black coating engineered to resist corrosion and rusting under all water conditions, backed by a 3-year warranty.",
+      finish: "Premium matte black coating engineered to resist corrosion and rusting under all water conditions.",
       balance: "Perfect low-profile engineering enables flush installation in zero-entry walk-in shower wet rooms.",
       story: "Crafted to preserve the clean, continuous visual plane of luxury tile installations by making the drainage system almost invisible."
     }
@@ -636,7 +636,7 @@ export const products = [
     tagline: "Exquisite brushed rose gold linear drainage designed to bring warmth and sophistication to your shower space.",
     description: "The ultimate tile-in drainer solution with a premium brushed rose gold finish. Integrates into your shower flooring, creating a continuous flow of design while delivering exceptional drainage capacity.",
     finishes: [],
-    finishGuarantee: "3-Year Rusting Warranty",
+    finishGuarantee: "Premium Finish",
     style: "Minimalist",
     specs: {
       "Drain Type": "Tile-Insert Linear Shower Drain",
@@ -646,7 +646,7 @@ export const products = [
     },
     bento: {
       sustainability: "Engineered with built-in hair catchers and direct-siphon traps to optimize flow rates without chemicals.",
-      finish: "Lustrous rose gold finish engineered to resist corrosion and rusting under all water conditions, backed by a 3-year warranty.",
+      finish: "Lustrous rose gold finish engineered to resist corrosion and rusting under all water conditions.",
       balance: "Perfect low-profile engineering enables flush installation in zero-entry walk-in shower wet rooms.",
       story: "Crafted to preserve the clean, continuous visual plane of luxury tile installations by making the drainage system almost invisible."
     }
@@ -678,7 +678,7 @@ export const products = [
     tagline: "Exquisite brushed gold linear drainage designed to bring warmth and sophistication to your shower space.",
     description: "The ultimate tile-in drainer solution with a premium brushed gold finish. Integrates into your shower flooring, creating a continuous flow of design while delivering exceptional drainage capacity.",
     finishes: [],
-    finishGuarantee: "3-Year Rusting Warranty",
+    finishGuarantee: "Premium Finish",
     style: "Minimalist",
     specs: {
       "Drain Type": "Tile-Insert Linear Shower Drain",
@@ -688,7 +688,7 @@ export const products = [
     },
     bento: {
       sustainability: "Engineered with built-in hair catchers and direct-siphon traps to optimize flow rates without chemicals.",
-      finish: "Lustrous gold finish engineered to resist corrosion and rusting under all water conditions, backed by a 3-year warranty.",
+      finish: "Lustrous gold finish engineered to resist corrosion and rusting under all water conditions.",
       balance: "Perfect low-profile engineering enables flush installation in zero-entry walk-in shower wet rooms.",
       story: "Crafted to preserve the clean, continuous visual plane of luxury tile installations by making the drainage system almost invisible."
     }
@@ -712,7 +712,7 @@ export const products = [
     tagline: "Symmetrical square format tile-in drainage engineered to harmonize with luxury floor tiles.",
     description: "The ultimate square tile-in drainer solution. Integrates seamlessly into your shower flooring layout, maintaining geometric lines while delivering highly efficient drainage.",
     finishes: [],
-    finishGuarantee: "3-Year Rusting Warranty",
+    finishGuarantee: "Premium Finish",
     style: "Minimalist",
     specs: {
       "Drain Type": "Tile-Insert Square Shower Drain",
@@ -722,7 +722,7 @@ export const products = [
     },
     bento: {
       sustainability: "Intelligent direct-siphon trap dynamics clear water fast without requiring harsh cleaning chemicals.",
-      finish: "Forged from marine-grade 304 stainless steel with a high-resistance finish, backed by a 3-year warranty against rusting under any water conditions.",
+      finish: "Forged from marine-grade 304 stainless steel with a high-resistance finish that prevents rusting under any water conditions.",
       balance: "Ultra-low installation height makes it highly compatible with modern flush floor wet rooms.",
       story: "Crafted for layouts where linear drains break the tile format. The square layout ensures total visual harmony with tiles of similar geometries."
     }

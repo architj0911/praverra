@@ -1,1 +1,22 @@
-[]
+[
+  {
+    "id": "rev_3yekr0p2c",
+    "productId": "praverra-tile-drainer-black",
+    "userName": "Developer Test",
+    "userEmail": "testerkkwawj@test.com",
+    "rating": 5,
+    "title": "Excellent build quality",
+    "comment": "This product fits perfectly and drains very fast.",
+    "createdAt": "2026-07-02T09:45:37.359Z"
+  },
+  {
+    "id": "rev_z1uzva3j7",
+    "productId": "praverra-head-shower-3-flow-20",
+    "userName": "Archit ",
+    "userEmail": "architj481@gmail.com",
+    "rating": 5,
+    "title": "Amazing Product",
+    "comment": "its a nice product 3 flow experience is too good mist i think is best flow its a nice feel standing below this shower",
+    "createdAt": "2026-07-02T09:48:49.646Z"
+  }
+]

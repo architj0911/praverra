@@ -53,7 +53,14 @@ export default function PrivacyPage() {
           <div className="space-y-4">
             <h2 className="font-headline-md text-[22px] text-secondary">5. Client Rights and Erasure</h2>
             <p className="font-body-md text-body-md text-on-surface-variant leading-relaxed">
-              If you wish to query, modify, or permanently remove your registry profiles and transaction log records from our server storage arrays, please contact our legal desk at <span className="text-white font-mono">info@praverra.in</span>. We will execute data erasure logs within 48 business hours.
+              If you wish to query, modify, or permanently remove your registry profiles and transaction log records from our server storage arrays, please contact our legal team at <a href="mailto:info@praverra.in" className="text-white font-mono hover:underline">info@praverra.in</a>. We will execute data erasure logs within 48 business hours.
+            </p>
+          </div>
+
+          <div className="space-y-4 pt-4 border-t border-outline-variant/10">
+            <h2 className="font-headline-md text-[22px] text-secondary">6. Legal Contact</h2>
+            <p className="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+              For any privacy inquiries or to query data usage rights, please contact our legal team directly at <a href="mailto:info@praverra.in" className="text-white font-mono hover:underline">info@praverra.in</a>.
             </p>
           </div>
         </div>

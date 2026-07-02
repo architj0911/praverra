@@ -52,15 +52,6 @@ export default function WarrantyPage() {
                 </p>
               </div>
 
-              <div className="border-l-2 border-primary pl-4 py-1 space-y-1">
-                <h3 className="font-title-lg text-white font-bold text-[16px]">Shower Drainers (Linear and Square)</h3>
-                <span className="inline-block bg-primary/10 text-primary border border-primary/20 text-[11px] font-label-md uppercase tracking-wider px-2 py-0.5 rounded mb-2">
-                  3-Year Rusting Warranty
-                </span>
-                <p className="font-body-md text-[13px] text-on-surface-variant leading-relaxed">
-                  Covers structural integrity and guarantees against rusting or corrosion of the marine-grade 304 stainless steel casting under all domestic water conditions.
-                </p>
-              </div>
 
               <div className="border-l-2 border-primary pl-4 py-1 space-y-1">
                 <h3 className="font-title-lg text-white font-bold text-[16px]">Hand Showers & Bath Accessories</h3>

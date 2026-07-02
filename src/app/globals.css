@@ -140,6 +140,14 @@ body {
   -ms-user-select: none;
 }
 
+/* Allow typing and selection in form fields */
+input, textarea, select, [contenteditable="true"] {
+  user-select: text !important;
+  -webkit-user-select: text !important;
+  -moz-user-select: text !important;
+  -ms-user-select: text !important;
+}
+
 /* Design System Typography Mappings */
 .font-display-lg { font-family: var(--font-eb-garamond), serif; }
 .font-headline-lg { font-family: var(--font-eb-garamond), serif; }
