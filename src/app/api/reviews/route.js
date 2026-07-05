@@ -8,10 +8,19 @@ const ordersFilePath = path.join(process.cwd(), "src/data/orders.json");
 
 // Helper to load reviews safely
 function getLocalReviews() {
-  if (!fs.existsSync(reviewsFilePath)) {
-    fs.writeFileSync(reviewsFilePath, JSON.stringify([]));
+  try {
+    if (!fs.existsSync(reviewsFilePath)) {
+      try {
+        fs.writeFileSync(reviewsFilePath, JSON.stringify([]));
+      } catch (writeErr) {
+        console.warn("[REVIEWS] Could not write initial reviews.json (expected in read-only environments):", writeErr.message);
+      }
+    }
+    return JSON.parse(fs.readFileSync(reviewsFilePath, "utf8"));
+  } catch (err) {
+    console.warn("[REVIEWS] Failed to read local reviews file:", err.message);
+    return [];
   }
-  return JSON.parse(fs.readFileSync(reviewsFilePath, "utf8"));
 }
 
 export async function GET(request) {
@@ -101,12 +110,31 @@ export async function POST(request) {
       return NextResponse.json({ error: "Rating must be an integer between 1 and 5" }, { status: 400 });
     }
 
-    const localAll = getLocalReviews();
+    let hasReviewed = false;
 
-    // Prevent duplicate reviews
-    const hasReviewed = localAll.some(
-      r => r.productId === productId && r.userEmail?.toLowerCase()?.trim() === email.toLowerCase().trim()
-    );
+    // Prevent duplicate reviews: check Supabase database first
+    try {
+      const { data, error } = await supabase
+        .from("reviews")
+        .select("id")
+        .eq("product_id", productId)
+        .eq("user_email", email.toLowerCase().trim());
+
+      if (error) {
+        throw error;
+      }
+      if (data && data.length > 0) {
+        hasReviewed = true;
+      }
+    } catch (dbError) {
+      console.warn("[REVIEWS] Supabase duplicate check failed, checking local fallback:", dbError.message);
+      // Fallback to checking local reviews
+      const localAll = getLocalReviews();
+      hasReviewed = localAll.some(
+        r => r.productId === productId && r.userEmail?.toLowerCase()?.trim() === email.toLowerCase().trim()
+      );
+    }
+
     if (hasReviewed) {
       return NextResponse.json({ error: "You have already reviewed this product." }, { status: 400 });
     }
@@ -123,9 +151,14 @@ export async function POST(request) {
       createdAt: new Date().toISOString()
     };
 
-    // Save to local file (as a persistent cache/fallback)
-    localAll.push(newReview);
-    fs.writeFileSync(reviewsFilePath, JSON.stringify(localAll, null, 2));
+    // Save to local file (wrap in try-catch so it won't crash in read-only environments like Vercel)
+    try {
+      const localAll = getLocalReviews();
+      localAll.push(newReview);
+      fs.writeFileSync(reviewsFilePath, JSON.stringify(localAll, null, 2));
+    } catch (fsError) {
+      console.warn("[REVIEWS] Local file write failed (expected on read-only environments like Vercel):", fsError.message);
+    }
 
     // Save to Supabase for permanent storage in production
     try {

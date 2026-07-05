@@ -41,6 +41,8 @@ export default function CategoryPage() {
     let list;
     if (currentCategorySlug === "showers") {
       list = products.filter(p => p.category === "overhead-showers" || p.category === "hand-showers");
+    } else if (currentCategorySlug === "drainers") {
+      list = products.filter(p => p.category === "shower-drainers" || p.category === "tile-drainers");
     } else {
       list = products.filter(p => p.category === currentCategorySlug);
     }
@@ -128,6 +130,41 @@ export default function CategoryPage() {
               }`}
             >
               Hand Showers
+            </Link>
+          </div>
+        )}
+
+        {(currentCategorySlug === "drainers" || currentCategorySlug === "shower-drainers" || currentCategorySlug === "tile-drainers") && (
+          <div className="flex justify-center gap-8 mb-12 border-b border-outline-variant/10 pb-6">
+            <Link
+              href="/category/drainers"
+              className={`font-label-md text-label-md uppercase tracking-[0.2em] transition-all pb-2 ${
+                currentCategorySlug === "drainers"
+                  ? "text-primary border-b-2 border-primary font-semibold"
+                  : "text-on-surface-variant hover:text-primary"
+              }`}
+            >
+              All Drainers
+            </Link>
+            <Link
+              href="/category/shower-drainers"
+              className={`font-label-md text-label-md uppercase tracking-[0.2em] transition-all pb-2 ${
+                currentCategorySlug === "shower-drainers"
+                  ? "text-primary border-b-2 border-primary font-semibold"
+                  : "text-on-surface-variant hover:text-primary"
+              }`}
+            >
+              Shower Drainers
+            </Link>
+            <Link
+              href="/category/tile-drainers"
+              className={`font-label-md text-label-md uppercase tracking-[0.2em] transition-all pb-2 ${
+                currentCategorySlug === "tile-drainers"
+                  ? "text-primary border-b-2 border-primary font-semibold"
+                  : "text-on-surface-variant hover:text-primary"
+              }`}
+            >
+              Tile Drainers
             </Link>
           </div>
         )}

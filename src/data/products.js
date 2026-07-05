@@ -349,7 +349,7 @@ export const products = [
     name: "Praverra Tile Drainer Matt",
     price: 1499,
     mrp: 1999,
-    category: "drainers",
+    category: "tile-drainers",
     image: "/products/drainers/praverra tile drainer matt/PRAVERRA TILE  DRAINER MATT COLOUR 1.png",
     images: [
       "/products/drainers/praverra tile drainer matt/PRAVERRA TILE  DRAINER MATT COLOUR 1.png",
@@ -392,9 +392,9 @@ export const products = [
   {
     id: "praverra-tile-drainer-black",
     name: "Praverra Tile Drainer Black",
-    price: 2249,
-    mrp: 4499,
-    category: "drainers",
+    price: 1749,
+    mrp: 3499,
+    category: "tile-drainers",
     image: "/products/drainers/praverra tile drainer black/PRAVERRA TILE DRAINER BLACK COLOUR 6.png",
     images: [
       "/products/drainers/praverra tile drainer black/PRAVERRA TILE DRAINER BLACK COLOUR 6.png",
@@ -413,9 +413,9 @@ export const products = [
     ],
     craftsmanshipImage: "/products/drainers/praverra tile drainer black/PRAVERRA TILE DRAINER BLACK COLOUR 8.png",
     sizes: [
-      { size: "12*4", mrp: 4499, price: 2249 },
-      { size: "16*4", mrp: 5999, price: 2999 },
-      { size: "24*4", mrp: 6999, price: 3499 }
+      { size: "12*4", mrp: 3499, price: 1749 },
+      { size: "16*4", mrp: 4999, price: 2499 },
+      { size: "24*4", mrp: 5999, price: 2999 }
     ],
     tagline: "Bold matte black linear drainage designed to elevate modern shower architecture.",
     description: "The ultimate tile-in drainer solution with a premium matte black finish. Integrates into your shower flooring, creating a continuous flow of design while delivering exceptional drainage capacity.",
@@ -438,9 +438,9 @@ export const products = [
   {
     id: "praverra-tile-drainer-gold",
     name: "Praverra Tile Drainer Gold",
-    price: 2499,
-    mrp: 4999,
-    category: "drainers",
+    price: 1999,
+    mrp: 3999,
+    category: "tile-drainers",
     image: "/products/drainers/praverra tile drainer gold/PRAVERRA TILE DRAINER GOLD COLOUR 3.png",
     images: [
       "/products/drainers/praverra tile drainer gold/PRAVERRA TILE DRAINER GOLD COLOUR 3.png",
@@ -457,9 +457,9 @@ export const products = [
     ],
     craftsmanshipImage: "/products/drainers/praverra tile drainer gold/PRAVERRA TILE DRAINER GOLD COLOUR 6.png",
     sizes: [
-      { size: "12*4", mrp: 4999, price: 2499 },
-      { size: "16*4", mrp: 6999, price: 3499 },
-      { size: "24*4", mrp: 7999, price: 3999 }
+      { size: "12*4", mrp: 3999, price: 1999 },
+      { size: "16*4", mrp: 5999, price: 2999 },
+      { size: "24*4", mrp: 6999, price: 3499 }
     ],
     tagline: "Exquisite brushed gold linear drainage designed to bring warmth and sophistication to your shower space.",
     description: "The ultimate tile-in drainer solution with a premium brushed gold finish. Integrates into your shower flooring, creating a continuous flow of design while delivering exceptional drainage capacity.",
@@ -482,9 +482,9 @@ export const products = [
   {
     id: "praverra-tile-drainer-rose-gold",
     name: "Praverra Tile Drainer Rose Gold",
-    price: 2499,
-    mrp: 4999,
-    category: "drainers",
+    price: 1999,
+    mrp: 3999,
+    category: "tile-drainers",
     image: "/products/drainers/praverra tile drainer rose gold/PRAVERRA TILE DRAINER  ROSE GOLD COLOUR 4.png",
     images: [
       "/products/drainers/praverra tile drainer rose gold/PRAVERRA TILE DRAINER  ROSE GOLD COLOUR 4.png",
@@ -501,9 +501,9 @@ export const products = [
     ],
     craftsmanshipImage: "/products/drainers/praverra tile drainer rose gold/PRAVERRA TILE DRAINER  ROSE GOLD COLOUR 6.png",
     sizes: [
-      { size: "12*4", mrp: 4999, price: 2499 },
-      { size: "16*4", mrp: 6999, price: 3499 },
-      { size: "24*4", mrp: 7999, price: 3999 }
+      { size: "12*4", mrp: 3999, price: 1999 },
+      { size: "16*4", mrp: 5999, price: 2999 },
+      { size: "24*4", mrp: 6999, price: 3499 }
     ],
     tagline: "Exquisite brushed rose gold linear drainage designed to bring warmth and sophistication to your shower space.",
     description: "The ultimate tile-in drainer solution with a premium brushed rose gold finish. Integrates into your shower flooring, creating a continuous flow of design while delivering exceptional drainage capacity.",
@@ -528,7 +528,7 @@ export const products = [
     name: "Praverra Shower Drainer Matt",
     price: 999,
     mrp: 1999,
-    category: "drainers",
+    category: "shower-drainers",
     image: "/products/drainers/praverra shower drainer matt/PRAVERRA SHOWER DRAINER MATT COLOUR 2.png",
     images: [
       "/products/drainers/praverra shower drainer matt/PRAVERRA SHOWER DRAINER MATT COLOUR 2.png",
@@ -569,9 +569,9 @@ export const products = [
   {
     id: "praverra-shower-drainer-black",
     name: "Praverra Shower Drainer Black",
-    price: 2249,
-    mrp: 4499,
-    category: "drainers",
+    price: 1749,
+    mrp: 3499,
+    category: "shower-drainers",
     image: "/products/drainers/praverra shower drainer black/PRAVERRA SHOWER DRAINER BLACK COLOUR 5.png",
     images: [
       "/products/drainers/praverra shower drainer black/PRAVERRA SHOWER DRAINER BLACK COLOUR 5.png",
@@ -587,9 +587,9 @@ export const products = [
     ],
     craftsmanshipImage: "/products/drainers/praverra shower drainer black/PRAVERRA SHOWER DRAINER BLACK COLOUR 1.png",
     sizes: [
-      { size: "12*4", mrp: 4499, price: 2249 },
-      { size: "16*4", mrp: 5999, price: 2999 },
-      { size: "24*4", mrp: 6999, price: 3499 }
+      { size: "12*4", mrp: 3499, price: 1749 },
+      { size: "16*4", mrp: 4999, price: 2499 },
+      { size: "24*4", mrp: 5999, price: 2999 }
     ],
     tagline: "Bold matte black linear drainage designed to elevate modern shower architecture.",
     description: "The ultimate tile-in drainer solution with a premium matte black finish. Integrates into your shower flooring, creating a continuous flow of design while delivering exceptional drainage capacity.",
@@ -612,9 +612,9 @@ export const products = [
   {
     id: "praverra-shower-drainer-rose-gold",
     name: "Praverra Shower Drainer Rose Gold",
-    price: 2499,
-    mrp: 4999,
-    category: "drainers",
+    price: 1999,
+    mrp: 3999,
+    category: "shower-drainers",
     image: "/products/drainers/praverra shower drainer rose gold/PRAVERRA SHOWER DRAINER ROSE GOLD COLOUR 1.png",
     images: [
       "/products/drainers/praverra shower drainer rose gold/PRAVERRA SHOWER DRAINER ROSE GOLD COLOUR 1.png",
@@ -629,9 +629,9 @@ export const products = [
     ],
     craftsmanshipImage: "/products/drainers/praverra shower drainer rose gold/PRAVERRA SHOWER DRAINER ROSE GOLD COLOUR 4.png",
     sizes: [
-      { size: "12*4", mrp: 4999, price: 2499 },
-      { size: "16*4", mrp: 6999, price: 3499 },
-      { size: "24*4", mrp: 7999, price: 3999 }
+      { size: "12*4", mrp: 3999, price: 1999 },
+      { size: "16*4", mrp: 5999, price: 2999 },
+      { size: "24*4", mrp: 6999, price: 3499 }
     ],
     tagline: "Exquisite brushed rose gold linear drainage designed to bring warmth and sophistication to your shower space.",
     description: "The ultimate tile-in drainer solution with a premium brushed rose gold finish. Integrates into your shower flooring, creating a continuous flow of design while delivering exceptional drainage capacity.",
@@ -654,9 +654,9 @@ export const products = [
   {
     id: "praverra-shower-drainer-gold",
     name: "Praverra Shower Drainer Gold",
-    price: 2499,
-    mrp: 4999,
-    category: "drainers",
+    price: 1999,
+    mrp: 3999,
+    category: "shower-drainers",
     image: "/products/drainers/praverra shower drainer gold colour/PRAVERRA SHOWER DRAINER  GOLD COLOUR 1.png",
     images: [
       "/products/drainers/praverra shower drainer gold colour/PRAVERRA SHOWER DRAINER  GOLD COLOUR 1.png",
@@ -671,9 +671,9 @@ export const products = [
     ],
     craftsmanshipImage: "/products/drainers/praverra shower drainer gold colour/PRAVERRA SHOWER DRAINER  GOLD COLOUR 4.png",
     sizes: [
-      { size: "12*4", mrp: 4999, price: 2499 },
-      { size: "16*4", mrp: 6999, price: 3499 },
-      { size: "24*4", mrp: 7999, price: 3999 }
+      { size: "12*4", mrp: 3999, price: 1999 },
+      { size: "16*4", mrp: 5999, price: 2999 },
+      { size: "24*4", mrp: 6999, price: 3499 }
     ],
     tagline: "Exquisite brushed gold linear drainage designed to bring warmth and sophistication to your shower space.",
     description: "The ultimate tile-in drainer solution with a premium brushed gold finish. Integrates into your shower flooring, creating a continuous flow of design while delivering exceptional drainage capacity.",
@@ -698,7 +698,7 @@ export const products = [
     name: "Praverra Square Tile Drainer",
     price: 799,
     mrp: 1599,
-    category: "drainers",
+    category: "tile-drainers",
     image: "/products/drainers/praverra square tile drainer/PRAVERRA SQUARE TILE DRAINER 3.png",
     images: [
       "/products/drainers/praverra square tile drainer/PRAVERRA SQUARE TILE DRAINER 3.png",
@@ -739,6 +739,13 @@ export const categories = [
       { id: "hand-showers", name: "Hand Showers" }
     ]
   },
-  { id: "drainers", name: "Drainers" },
+  { 
+    id: "drainers", 
+    name: "Drainers",
+    subcategories: [
+      { id: "shower-drainers", name: "Shower Drainers" },
+      { id: "tile-drainers", name: "Tile Drainers" }
+    ]
+  },
   { id: "accessories", name: "Accessories" }
 ];

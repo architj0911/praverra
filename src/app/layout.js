@@ -17,7 +17,7 @@ const ebGaramond = EB_Garamond({
 export const metadata = {
   metadataBase: new URL("https://www.praverra.in"),
   title: "Praverra | Luxury Bathware & Bathroom Accessories",
-  description: "Discover premium bathware, faucets, showers, drainers, and luxury bathroom accessories crafted for modern living. Designed for perfect flow by Praverra.",
+  description: "Praverra harmonizes bespoke luxury craftsmanship with advanced smart-bathing technology to redefine your daily water rituals. Experience an unprecedented, highly personalized bathing sanctuary designed for sensory flow, wellness, and modern elegance.",
   icons: {
     icon: "/logo domain.png",
     shortcut: "/logo domain.png",
@@ -36,7 +36,7 @@ export const metadata = {
     url: "https://www.praverra.in",
     siteName: "Praverra",
     title: "Praverra | Luxury Bathware & Bathroom Accessories",
-    description: "Discover premium bathware, faucets, showers, drainers, and luxury bathroom accessories crafted for modern living. Designed for perfect flow by Praverra.",
+    description: "Praverra harmonizes bespoke luxury craftsmanship with advanced smart-bathing technology to redefine your daily water rituals. Experience an unprecedented, highly personalized bathing sanctuary designed for sensory flow, wellness, and modern elegance.",
     images: [
       {
         url: "/logo domain.png",
@@ -49,7 +49,7 @@ export const metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Praverra | Luxury Bathware & Bathroom Accessories",
-    description: "Discover premium bathware, faucets, showers, drainers, and luxury bathroom accessories crafted for modern living. Designed for perfect flow by Praverra.",
+    description: "Praverra harmonizes bespoke luxury craftsmanship with advanced smart-bathing technology to redefine your daily water rituals. Experience an unprecedented, highly personalized bathing sanctuary designed for sensory flow, wellness, and modern elegance.",
     images: ["/logo domain.png"],
   },
 };
